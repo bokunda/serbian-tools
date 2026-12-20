@@ -1,0 +1,24 @@
+{
+  "name": "serbian-tools",
+  "version": "1.0.0",
+  "description": "Serbian payment and business helpers: NBS IPS QR codes (SVG/PNG), PIB and bank account checks, model 97 references, VAT and Latin/Cyrillic transliteration. No dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+    "./png": { "types": "./src/png.d.ts", "default": "./src/png.js" }
+  },
+  "files": ["src", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test",
+    "start": "node server/server.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["serbia", "srbija", "ips", "ips-qr", "nbs", "qr-code", "pib", "model-97", "pdv", "vat", "cyrillic", "latinica", "cirilica"],
+  "author": "Bitcrafta (https://bitcrafta.com)",
+  "license": "MIT",
+  "homepage": "https://bitcrafta.com/api/",
+  "repository": { "type": "git", "url": "git+https://github.com/bokunda/serbian-tools.git" },
+  "bugs": { "url": "https://github.com/bokunda/serbian-tools/issues" }
+}
