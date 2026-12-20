@@ -14,8 +14,10 @@ Try the tools in your browser at [bitcrafta.com/open-source](https://bitcrafta.c
 ## Install
 
 ```bash
-npm install serbian-tools
+npm install github:bokunda/serbian-tools
 ```
+
+(The npm registry release, `npm install serbian-tools`, is coming soon.)
 
 Works in browsers and Node.js 18+. ES modules, TypeScript types included.
 
